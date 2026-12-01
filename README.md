@@ -1,1 +1,41 @@
 # naphatsawanchaihan
+<div align="center">
+  <h1>สวัสดีค่ะ เราชื่อ [ชื่อเล่น หรือ ชื่อของคุณ] 🌷✨</h1>
+  <h3>[ตำแหน่งงาน หรือ คำนิยามสั้นๆ เช่น Frontend Developer | UX/UI Enthusiast]</h3>
+  
+  <p>
+    <a href="https://linkedin.com/in/your-username" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="mailto:your.email@example.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <a href="https://your-portfolio.com" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=About.me&logoColor=white" />
+    </a>
+  </p>
+</div>
+
+---
+
+### 👩‍💻 เกี่ยวกับเรา (About Me)
+- 🔭 ตอนนี้กำลังโฟกัสและทำโปรเจกต์เกี่ยวกับ **[ชื่อโปรเจกต์ หรือ เรื่องที่กำลังทำ]**
+- 🌱 กำลังอัปสกิลและเรียนรู้เรื่อง **[เทคโนโลยีที่กำลังศึกษา เช่น Next.js, TypeScript, Tailwind CSS]**
+- 👯 ยินดีร่วมงานและเปิดรับโอกาสใหม่ๆ ด้าน **[สายงานที่สนใจ เช่น Web Development, Data Analytics]**
+- 💬 ทักมาพูดคุยหรือปรึกษาได้ทุกเรื่องเกี่ยวกับ **[ความถนัดของคุณ เช่น React, Python, การออกแบบ UI]**
+- ⚡ Fun fact: **[เรื่องน่ารักๆ หรือไลฟ์สไตล์ของคุณ เช่น ชอบเขียนโค้ดพร้อมฟังเพลง Lo-fi และจิบมัทฉะลาเต้]**
+
+---
+
+### 🛠️ Tech Stack & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma,python,git,vscode" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ใส่_USERNAME_ของคุณ&show_icons=true&theme=rose_pine&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ใส่_USERNAME_ของคุณ&layout=compact&langs_count=8&theme=rose_pine"/>
+</div>
