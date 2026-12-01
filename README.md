@@ -1,6 +1,6 @@
 # naphatsawanchaihan
 <div align="center">
-  <h1>สวัสดีค่ะ เราชื่อ [อาย นภัสวรรณ ใจหาญ] 🌷✨</h1>
+  <h1>สวัสดีค่ะ เราชื่อ อาย นภัสวรรณ ใจหาญ 🌷✨</h1>
   <h3>[ตำแหน่งงาน หรือ คำนิยามสั้นๆ เช่น Frontend Developer | UX/UI Enthusiast]</h3>
   
   <p>
